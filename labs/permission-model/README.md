@@ -10,7 +10,7 @@ reads every `orders.` topic through the group `orders-reader`, and `svc-checkout
 patterns, which deny everything. The BROKA side of the model, teams, roles and environments, is set up
 in BROKA itself.
 
-**Edition:** the Kafka part works with Community. The RabbitMQ part requires BROKA Commercial.
+**Edition:** Community
 
 ## Requirements
 
@@ -87,7 +87,7 @@ reach it. The default, `host.docker.internal`, works on Docker Desktop. On Linux
 `KAFKA_ADVERTISED_HOST` in `.env` to the host's IP address before you start the lab, and use that IP in
 the connection.
 
-### RabbitMQ (requires BROKA Commercial)
+### RabbitMQ
 
 Add a RabbitMQ connection:
 
@@ -121,7 +121,7 @@ On Linux, use the host's IP address instead of `host.docker.internal`.
    reaches the cluster. The console's permission and the broker's ACLs are separate checks: nothing
    done in BROKA's roles is written to Kafka.
 
-### RabbitMQ (requires BROKA Commercial)
+### RabbitMQ
 
 1. **RabbitMQ ▸ Users & Permissions**, vhost `commerce`. `broka` carries the administrator tag.
    `svc-payments` has `.*` for configure, write and read, and `svc-orders` has `^orders\.` for all

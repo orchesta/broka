@@ -11,12 +11,12 @@ is paused and `telemetry` pages to disk. Two STOMP consumers stay attached: one 
 the 20 messages on `returns.inbound`. The dead-letter queue holds failures from `orders`, `payments` and
 `events`.
 
-**Edition:** requires BROKA Commercial.
+**Edition:** Community
 
 ## Requirements
 
 - Docker with Compose v2
-- BROKA Commercial running, for example from [`install/`](../../install/) with the Commercial images
+- BROKA running, for example from [`install/`](../../install/)
 - Host port 18161 free, or change it in `.env`
 
 ## Run

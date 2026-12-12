@@ -6,12 +6,12 @@ of them have been delivered five and six times. A third consumer keeps polling, 
 and then goes on asking a quiet stream. The other group, `analytics`, has read nothing, and an entry it had
 not reached was deleted from the middle of the stream, so Redis cannot count its lag.
 
-**Edition:** requires BROKA Commercial.
+**Edition:** Community
 
 ## Requirements
 
 - Docker with Compose v2
-- A running BROKA Commercial installation
+- A running BROKA installation
 - Host port 16379 free (change it with `REDIS_PORT` in `.env`)
 
 ## Run

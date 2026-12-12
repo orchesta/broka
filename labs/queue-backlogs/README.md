@@ -7,7 +7,7 @@ acknowledges 5 a second, so it always holds 20 unacknowledged messages and the r
 `payments.charge` from its own argument while the same policy also matches it. A dead-letter queue holds
 seven rejected payments to replay, and an empty spare queue is there to move a backlog into.
 
-**Edition:** requires BROKA Commercial.
+**Edition:** Community
 
 ## Requirements
 

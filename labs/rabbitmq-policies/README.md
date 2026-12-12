@@ -7,12 +7,12 @@ on top with a stricter TTL. The stream `orders.events` matches a policy that set
 accepts, so nothing governs it. One policy's pattern is unanchored and catches a queue it was not written
 for, two policies tie on priority over `payments.charge`, and `inventory.sync` matches nothing.
 
-**Edition:** requires BROKA Commercial.
+**Edition:** Community
 
 ## Requirements
 
 - Docker with Compose v2
-- BROKA Commercial running, for example from [`install/`](../../install/) with the Commercial images
+- BROKA running, for example from [`install/`](../../install/)
 - Host ports 15730 (management) and 15731 (AMQP) free, or change them in `.env`
 
 ## Run

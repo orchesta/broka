@@ -7,7 +7,7 @@ that does not exist, a dead-letter exchange and queue, and a headers exchange wi
 publishes once full. A background publisher keeps sending messages that route and messages that route
 nowhere, so the unroutable path shows up as a rate.
 
-**Edition:** requires BROKA Commercial.
+**Edition:** Community
 
 ## Requirements
 

@@ -7,12 +7,12 @@ slab class. A background load then writes page fragments of about 2.4 KB to it. 
 page, so it evicts inside the one page it has, all the time, while the node's memory used reads far
 below its limit. `cache-b` has a 64 MB limit, a working set that is read back, and no evictions.
 
-**Edition:** requires BROKA Commercial.
+**Edition:** Community
 
 ## Requirements
 
 - Docker with Compose v2
-- BROKA Commercial running, for example from [`install/`](../../install/) with the Commercial images
+- BROKA running, for example from [`install/`](../../install/)
 - Host ports 11311 and 11312 free, or change them in `.env`
 
 ## Run

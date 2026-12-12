@@ -66,6 +66,7 @@ code lives here under `learn/<platform>/`, numbered in lesson order, and runs on
 | [`kafka/04-consumers`](learn/kafka/04-consumers/) | [Consuming: offsets, groups and where to start](https://broka.dev/learn/kafka/consuming-offsets-and-where-to-start) | Community |
 | [`kafka/05-consumer-groups`](learn/kafka/05-consumer-groups/) | [Consumer groups and partition assignment](https://broka.dev/learn/kafka/consumer-groups-and-partition-assignment) | Community |
 | [`kafka/06-consumer-lag`](learn/kafka/06-consumer-lag/) | [Consumer lag and resetting offsets safely](https://broka.dev/learn/kafka/consumer-lag-and-resetting-offsets) | Community |
+| [`kafka/07-records`](learn/kafka/07-records/) | [What a record carries: headers, timestamps and compression](https://broka.dev/learn/kafka/records-headers-timestamps-and-compression) | Community |
 
 ## License
 
